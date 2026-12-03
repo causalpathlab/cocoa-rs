@@ -1,13 +1,12 @@
 [package]
 name = "cocoa-rs"
-version = "0.6.2"
+version = "0.6.3"
 edition = "2021"
 rust-version = "1.91"
 license = "MIT"
 authors = ["Yongjin Park <ypp@stat.ubc.ca> <yongjin.park@ubc.ca>"]
 description = "Counterfactual Confounder Adjustment for Differential Analysis"
 repository = "https://github.com/causalpathlab/cocoa-rs"
-homepage = "https://github.com/causalpathlab/cocoa-rs"
 readme = "README.md"
 keywords = ["genomics", "single-cell", "diffexp", "causal"]
 categories = ["science", "command-line-utilities"]
